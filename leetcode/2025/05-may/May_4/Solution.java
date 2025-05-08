@@ -1,3 +1,5 @@
+package Year_2025.May.May_4;
+
 class Solution {
     static {
         initialize();
