@@ -4,3 +4,8 @@ Adnan
 *.class
 out/
 target/
+.vscode/
+*.pyc
+__pycache__/
+*.swp
+.DS_Store

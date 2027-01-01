@@ -1,131 +1,51 @@
-# 🚀 DSA — Data Structures & Algorithms  
+# Data Structures and Algorithms
 
-A comprehensive collection of **Data Structure** and **Algorithm** implementations, organized by topic — built and maintained by **[@vimalyad](https://github.com/vimalyad)**.  
-This repository is aimed at helping learners and developers strengthen their DSA concepts through clean, practical examples and interview-style problems.
+[Problem index](docs/problem-index.md) · [Practice by month](leetcode/) · [Complexity notes](docs/complexity-analysis.md)
 
----
+Explore Java implementations by topic or follow the practice archive from March 2025 through April 2026. The archive keeps multiple approaches to the same problem together, including solutions written in Ruby and TypeScript.
 
-## 📂 Repository Structure  
+## Where to start
 
-```text
-DSA/
-├── Go/Recursion-1         # Solving interview questions in Go (recursion focus)
-├── array                  # Array algorithms & problems
-├── binary_tree            # Binary tree data-structures & problems
-├── bit_manipulation       # Bit-wise operations & problems
-├── graph                  # Graph data-structures & graph algorithms
-├── linkedlist             # Linked list data-structures & problems
-├── map                    # Map / HashMap related problems
-├── queue                  # Queue and deque implementations
-├── recursion              # Recursion-based problems
-├── stack                  # Stack data-structure & problems
-├── tries                  # Tries data-structure & problems
-├── .idea                  # IDE configuration files (local development)
-└── README.md              # ← You are here
-````
+| Question | Examples |
+| --- | --- |
+| How does a search narrow its candidates? | [Binary search trees](data-structures/binary-trees/binary_search_tree/) · [Tries](data-structures/tries/) |
+| How can we avoid repeated work? | [Recursion](algorithms/recursion/) · [Dynamic programming](algorithms/dynamic-programming/) · [Backtracking](algorithms/backtracking/) |
+| How do we manage a stream of values? | [Stacks](data-structures/stacks/) · [Queues](data-structures/queues/) · [Heaps](data-structures/heaps/) |
+| How do we represent relationships? | [Linked lists](data-structures/linked-lists/) · [Graphs](data-structures/graphs/) · [Hash maps](data-structures/hash-maps/) |
+| How do we process ranges? | [Arrays](data-structures/arrays/) · [Segment trees](data-structures/segment-trees/) |
+| How do we reason about numbers? | [Number theory](algorithms/number-theory/) · [Bit manipulation](algorithms/bit-manipulation/) |
 
----
+## Collection statistics
 
-## 🎯 What This Repository Contains
+<!-- stats -->
+| Collection | Java | Ruby | TypeScript |
+| --- | ---: | ---: | ---: |
+| Topic examples | 217 | 0 | 0 |
+| Practice archive | 364 | 6 | 3 |
+| **Total** | **581** | **6** | **3** |
 
-* Topic-wise folders dedicated to individual data structures or algorithmic paradigms.
-* Multiple code examples and common interview problems.
-* A separate folder for Go language (`Go/Recursion-1`) demonstrating recursion problems.
-* Structured and modular approach for easy understanding.
-* Ideal for **DSA practice, interview preparation**, and **concept revision**.
+The archive spans **14 months** and also contains 47 Markdown files and 2 text files. Counts refer to files, including helpers and alternate solutions. They do not measure unique problems or consecutive days.
+<!-- /stats -->
 
----
+## Run the Java examples
 
-## ✅ Why and How to Use
+Use JDK 25 or newer. Some examples use compact source files. From the repository root, compile the topic collection together so shared classes are available.
 
-### 💡 Why
+```sh
+mkdir -p out
+find algorithms data-structures -name '*.java' > out/sources.txt
+javac --release 25 -proc:none -d out @out/sources.txt
+java -cp out recursion.factorial
+```
 
-* Learn, practice, and master essential DSA topics step by step.
-* Suitable for beginners, students preparing for coding interviews, and developers revising core concepts.
-* Helps build strong problem-solving skills and clean coding habits.
+The example prints 24 and 10 for the factorial and sum of the integers from 1 through 4.
 
-### 🧩 How
+Practice files reuse class names. Compile them separately with `java scripts/CheckArchive.java`. The checker includes a sibling TreeNode helper where available and removes temporary class files on exit. Compilation checks syntax and dependencies. It does not verify the answers against an online judge.
 
-1. **Pick a topic** folder (e.g., `graph`, `bit_manipulation`, or `linkedlist`).
-2. Explore the source files inside — each one contains implementations or problems on that topic.
-3. Try to **understand and reimplement** the code on your own.
-4. Analyze **time and space complexity** of each approach.
-5. Modify, extend, or optimize the code to improve your skills.
-6. Optionally, explore the `Go/Recursion-1` folder for recursion exercises written in Go.
+## Maintain the index
 
----
+1. Add a topic example or a practice file under `leetcode/YYYY/MM-month/`. Keep alternatives in separate files.
+2. For an archive entry, add a tab-separated row to [archive.tsv](scripts/archive.tsv) with the path relative to leetcode, topic and descriptive title.
+3. Run `python3 scripts/build_index.py` and commit the generated statistics and indexes. Use `python3 scripts/build_index.py --check` to check freshness without writing.
 
-## 🔍 Tips for Getting Started
-
-* Begin with fundamental topics like `array` and `stack` before moving to advanced ones like `graph` or `binary_tree`.
-* Maintain consistent naming and folder structure when adding your own files.
-* Track your progress — mark solved problems and revisit challenging ones later.
-* Compare multiple approaches (iterative, recursive, optimized).
-* Study patterns like **divide and conquer**, **two-pointer**, **sliding window**, etc.
-
----
-
-## 🧠 Topics Covered
-
-* **Data Structures**
-
-  * Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Hash Maps, Heaps
-
-* **Algorithms**
-
-  * Sorting & Searching
-  * Recursion & Backtracking
-  * Bit Manipulation
-  * Greedy Algorithms
-  * Graph Traversals (BFS, DFS)
-  * Dynamic Programming
-
----
-
-## 📝 Contributing
-
-Contributions are always welcome!
-
-If you'd like to add new problems, improve solutions, or update documentation:
-
-1. **Fork** this repository.
-2. Create a new branch:
-
-   ```bash
-   git checkout -b feature/new-topic
-   ```
-3. Add your code or documentation.
-4. Commit your changes:
-
-   ```bash
-   git commit -m "Added [topic/problem name]"
-   ```
-5. Push the branch:
-
-   ```bash
-   git push origin feature/new-topic
-   ```
-6. Open a **Pull Request**.
-
-> 💡 Follow the folder structure and naming conventions for better organization.
-
----
-
-## 📜 License
-
-This project is **open-source** and available for educational and personal use.
-You’re free to learn from, modify, and share the code with proper attribution.
-
----
-
-## 💬 Contact
-
-For queries, feedback, or suggestions —
-open an **Issue** on [GitHub](https://github.com/yamiSukehiro2907/DSA/issues)
-or connect directly via GitHub discussions.
-
----
-
-### 🌟 If you found this helpful, don’t forget to star the repo!
-
-Happy Coding and Keep Learning! 🚀
+Maintained by [Vimal Kumar Yadav](https://github.com/vimalyad).

@@ -1,0 +1,423 @@
+path	topic	title
+2025/03-march/Date_28/C++.md	Graphs	Maximum points from grid queries
+2025/03-march/Date_28/Go.md	Graphs	Maximum points from grid queries
+2025/03-march/Date_28/Java.md	Graphs	Maximum points from grid queries
+2025/03-march/Date_28/problem.txt	Graphs	Maximum points from grid queries
+2025/03-march/Date_28/python.md	Graphs	Maximum points from grid queries
+2025/03-march/Date_29/Java.md	Math and counting	Maximum score using prime factors
+2025/03-march/Date_30/Java.md	Strings	Partition labels
+2025/03-march/Date_31/C++.md	Heaps and intervals	Put marbles in bags
+2025/03-march/Date_31/Go.md	Heaps and intervals	Put marbles in bags
+2025/03-march/Date_31/Java.md	Heaps and intervals	Put marbles in bags
+2025/03-march/Date_31/Python.md	Heaps and intervals	Put marbles in bags
+2025/03-march/Date_31/problem.txt	Heaps and intervals	Put marbles in bags
+2025/04-april/Date_11/Approach.md	Math and counting	Count symmetric integers
+2025/04-april/Date_11/Java.md	Math and counting	Count symmetric integers
+2025/04-april/Date_12/Approach.md	Math and counting	Count good integers (empty note)
+2025/04-april/Date_12/Java.md	Math and counting	Count good integers (empty note)
+2025/04-april/Date_12/Solution.java	Math and counting	Count good integers
+2025/04-april/Date_2/Java.md	Arrays	Maximum triplet value
+2025/04-april/Date_23/Java.java	Math and counting	Count largest digit-sum groups
+2025/04-april/Date_28/Java.java	Arrays	Count subarrays below a score
+2025/04-april/Date_28/Problem.md	Arrays	Count subarrays below a score
+2025/04-april/Date_28/finalSol.java	Arrays	Count subarrays below a score
+2025/04-april/Date_29/Approach.md	Arrays	Count subarrays by maximum frequency
+2025/04-april/Date_4/C++.md	Trees	Lowest common ancestor of deepest leaves
+2025/04-april/Date_4/Go.md	Trees	Lowest common ancestor of deepest leaves
+2025/04-april/Date_4/Java.md	Trees	Lowest common ancestor of deepest leaves
+2025/04-april/Date_4/Python.md	Trees	Lowest common ancestor of deepest leaves
+2025/04-april/Date_6/Approach.md	Dynamic programming	Largest divisible subset
+2025/04-april/Date_6/C++.md	Dynamic programming	Largest divisible subset
+2025/04-april/Date_6/Go.md	Dynamic programming	Largest divisible subset
+2025/04-april/Date_6/Java.md	Dynamic programming	Largest divisible subset
+2025/04-april/Date_6/Python.md	Dynamic programming	Largest divisible subset
+2025/04-april/Date_7/Approach.md	Dynamic programming	Partition equal subset sum
+2025/04-april/Date_7/C++.md	Dynamic programming	Partition equal subset sum
+2025/04-april/Date_7/Go.md	Dynamic programming	Partition equal subset sum
+2025/04-april/Date_7/Java.md	Dynamic programming	Partition equal subset sum
+2025/04-april/Date_7/Python.md	Dynamic programming	Partition equal subset sum
+2025/04-april/Date_8/Approach.md	Arrays	Make array elements distinct
+2025/04-april/Date_8/C++.md	Arrays	Make array elements distinct
+2025/04-april/Date_8/Go.md	Arrays	Make array elements distinct
+2025/04-april/Date_8/Java.md	Arrays	Make array elements distinct
+2025/04-april/Date_8/Python.md	Arrays	Make array elements distinct
+2025/04-april/Date_9/Approach.md	Arrays	Make array values equal to K
+2025/04-april/Date_9/C++.md	Arrays	Make array values equal to K
+2025/04-april/Date_9/Go.md	Arrays	Make array values equal to K
+2025/04-april/Date_9/Java.md	Arrays	Make array values equal to K
+2025/04-april/Date_9/Python.md	Arrays	Make array values equal to K
+2025/05-may/May_1/Approach.md	Binary search	Maximum number of tasks assigned
+2025/05-may/May_1/Max_tasks_can_be_assigned.java	Binary search	Maximum number of tasks assigned
+2025/05-may/May_1/Test.java	Binary search	Maximum number of tasks assigned
+2025/05-may/May_10/Test.java	Arrays	Minimum sum of two arrays
+2025/05-may/May_11/Test.java	Arrays	Three consecutive odd values
+2025/05-may/May_12/Solve.java	Math and counting	Find even numbers
+2025/05-may/May_14/Approach.md	Math and counting	String length after transformations
+2025/05-may/May_14/S.java	Math and counting	String length after transformations
+2025/05-may/May_14/Test.java	Math and counting	String length after transformations
+2025/05-may/May_15/Approach.md	Strings	Longest unequal adjacent groups subsequence I
+2025/05-may/May_15/Java.java	Strings	Longest unequal adjacent groups subsequence I
+2025/05-may/May_15/Test.java	Arrays	Insert interval
+2025/05-may/May_16/Approach.md	Dynamic programming	Longest unequal adjacent groups subsequence II
+2025/05-may/May_16/Java.java	Dynamic programming	Longest unequal adjacent groups subsequence II
+2025/05-may/May_17/Approach.md	Arrays	Sort colors
+2025/05-may/May_17/Java.java	Arrays	Sort colors
+2025/05-may/May_18/Editorial.java	Dynamic programming	Color a grid
+2025/05-may/May_18/Test.java	Dynamic programming	Color a grid
+2025/05-may/May_2/Approach.md	Strings	Push dominoes (empty note)
+2025/05-may/May_2/Test.java	Strings	Push dominoes
+2025/05-may/May_25/Approach2.java	Strings	Longest palindrome from two-letter words
+2025/05-may/May_25/Java.java	Strings	Longest palindrome from two-letter words
+2025/05-may/May_26/Java.java	Graphs	Largest path value
+2025/05-may/May_27/Approach1.java	Trees	Connect trees to maximize target nodes I
+2025/05-may/May_27/Approach2.java	Trees	Connect trees to maximize target nodes I
+2025/05-may/May_28/Approach.java	Trees	Connect trees to maximize target nodes II
+2025/05-may/May_29/Approach1.java	Graphs	Closest meeting node
+2025/05-may/May_29/LinkedList.java	Linked lists	Linked list operations
+2025/05-may/May_29/NeetCode.java	Linked lists	Linked list operations
+2025/05-may/May_3/Approach.java	Arrays	Minimum domino rotations
+2025/05-may/May_3/Test.java	Arrays	Minimum domino rotations
+2025/05-may/May_31/Approach.java	Graphs	Snakes and ladders
+2025/05-may/May_4/Solve.java	Dynamic programming	Domino and tromino tiling
+2025/05-may/May_4/test.java	Math and counting	Number experiment
+2025/05-may/May_5/Java.java	Math and counting	Equivalent domino pairs
+2025/05-may/May_6/Solve.java	Arrays	Build array from permutation
+2025/05-may/May_7/Approach2.java	Graphs	Minimum time to reach a room I
+2025/05-may/May_7/Solve.java	Graphs	Minimum time to reach a room I
+2025/05-may/May_7/Solve2.java	Graphs	Minimum time to reach a room I
+2025/05-may/May_8/Approach.java	Graphs	Minimum time to reach a room II
+2025/06-june/June_10/Approach.java	Strings	Maximum frequency difference I
+2025/06-june/June_11/Approach.java	Strings	Maximum frequency difference II
+2025/06-june/June_13/Approach.java	Binary search	Minimize maximum pair difference
+2025/06-june/June_14/Approach.java	Math and counting	Min-max digit replacement
+2025/06-june/June_15/Approach.java	Math and counting	Maximum digit replacement difference
+2025/06-june/June_16/Approach.java	Arrays	Maximum increasing difference
+2025/06-june/June_17/Approach.java	Math and counting	Count good arrays
+2025/06-june/June_18/Approach.java	Arrays	Divide array into groups
+2025/06-june/June_19/Approach.java	Arrays	Partition array
+2025/06-june/June_2/Approach.java	Arrays	Candy distribution
+2025/06-june/June_20/Approach.java	Math and counting	Maximum Manhattan distance
+2025/06-june/June_21/Approach.java	Strings	Minimum deletions by frequency
+2025/06-june/June_22/Approach.java	Strings	Divide string into groups
+2025/06-june/June_23/Approach.java	Math and counting	K-mirror numbers
+2025/06-june/June_25/Approach.java	Binary search	Kth smallest product
+2025/06-june/June_26/Solve.java	Strings	Longest binary subsequence
+2025/06-june/June_28/Solve.java	Arrays	Maximum sum subsequence
+2025/06-june/June_29/Solve.java	Arrays	Count subsequences within a bound
+2025/06-june/June_3/Approach.java	Graphs	Maximum candies from boxes
+2025/06-june/June_4/Approach.java	Strings	Largest substring
+2025/06-june/June_5/Approach.java	Graphs	Smallest equivalent string
+2025/06-june/June_5/Optimize.java	Graphs	Smallest equivalent string
+2025/06-june/June_5/Test.java	Graphs	Count paths
+2025/06-june/June_6/Approach.java	Stacks and queues	Robot with a string
+2025/06-june/June_7/Approach.java	Stacks and queues	Clear stars
+2025/06-june/June_8/Number.java	Math and counting	Lexicographical numbers
+2025/06-june/June_9/Approach.java	Math and counting	Kth lexicographical number
+2025/07-july/July_10.java	Heaps and intervals	Reschedule meetings for free time II
+2025/07-july/July_11.java	Heaps and intervals	Meeting rooms
+2025/07-july/July_12.java	Dynamic programming	Earliest and latest rounds
+2025/07-july/July_13.java	Arrays	Match players and trainers
+2025/07-july/July_14.java	Linked lists	Linked list to decimal
+2025/07-july/July_15.java	Strings	Word validation
+2025/07-july/July_16.java	Dynamic programming	Longest valid subsequence
+2025/07-july/July_21.java	Strings	Make fancy string
+2025/07-july/July_22.java	Arrays	Maximum unique subarray
+2025/07-july/July_23.java	Stacks and queues	Maximum removal score
+2025/07-july/July_29.java	Trees	Remove duplicate folders
+2025/07-july/July_30.java	Arrays	Longest subarray
+2025/07-july/July_31.java	Bit manipulation	Subarray bitwise ORs
+2025/07-july/July_7.java	Heaps and intervals	Attend maximum events
+2025/07-july/July_8.java	Dynamic programming	Maximum event value
+2025/07-july/July_9.java	Heaps and intervals	Reschedule meetings for free time I
+2025/08-august/August_1.java	Dynamic programming	Pascal's triangle
+2025/08-august/August_11.java	Strings	Maximum palindrome sum
+2025/08-august/August_14.java	Strings	Largest repeated-digit number
+2025/08-august/August_15.java	Math and counting	Logarithm experiment
+2025/08-august/August_17.java	Dynamic programming	New 21 Game
+2025/08-august/August_18.java	Backtracking	24 Game
+2025/08-august/August_27.java	Dynamic programming	Longest V-shaped diagonal
+2025/08-august/August_3.java	Arrays	Maximum fruits harvested
+2025/08-august/August_30.java	Matrices and grids	Validate Sudoku
+2025/08-august/August_4.java	Arrays	Fruit into baskets
+2025/08-august/August_5.java	Arrays	Unplaced fruits
+2025/08-august/August_7.java	Dynamic programming	Maximum fruit collection
+2025/08-august/GFG_20.java	Binary search	Search a matrix
+2025/08-august/GFG_29.java	Strings	Minimum window
+2025/08-august/GFG_30.java	Arrays	Celebrity problem
+2025/08-august/Main.java	Graphs	Graph connectivity
+2025/08-august/Solution.java	Math and counting	Prime search
+2025/09-september/GFG_1.java	Design and simulation	Sum of modes
+2025/09-september/GFG_10.java	Strings	Largest swap
+2025/09-september/GFG_11.java	Arrays	Minimum jumps
+2025/09-september/GFG_13.java	Heaps and intervals	Minimum cutting cost
+2025/09-september/GFG_14.java	Arrays	Starting station
+2025/09-september/GFG_16.java	Stacks and queues	Evaluate postfix
+2025/09-september/GFG_17.java	Stacks and queues	Decode string
+2025/09-september/GFG_18.java	Stacks and queues	Next greater element
+2025/09-september/GFG_20.java	Stacks and queues	Longest subarray with stack
+2025/09-september/GFG_21.java	Practice notes	Empty class
+2025/09-september/GFG_22.java	Stacks and queues	Maximum of minimums
+2025/09-september/GFG_24.java	Stacks and queues	Queue operations
+2025/09-september/GFG_27.java	Stacks and queues	Minimum K bit flips
+2025/09-september/GFG_28.java	Arrays	Maximum subarray sum
+2025/09-september/GFG_29.java	Arrays	Longest bounded subarray
+2025/09-september/GFG_30.java	Backtracking	Generate binary strings
+2025/09-september/GFG_5.java	Linked lists	Segregate linked list
+2025/09-september/GFG_7.java	Linked lists	Merge K lists
+2025/09-september/GFG_8.java	Linked lists	Linked list merge sort
+2025/09-september/GFG_9.java	Arrays	Assign holes
+2025/09-september/L1616.java	Strings	Palindrome formation
+2025/09-september/L_1.java	Heaps and intervals	Maximum average ratio
+2025/09-september/L_10.java	Graphs	Minimum language teaching
+2025/09-september/L_11.java	Strings	Sort vowels
+2025/09-september/L_14.java	Strings	Spellchecker
+2025/09-september/L_16.java	Math and counting	Replace non-coprime numbers
+2025/09-september/L_17.java	Design and simulation	Food ratings
+2025/09-september/L_18.java	Design and simulation	Task manager
+2025/09-september/L_19.java	Design and simulation	Spreadsheet
+2025/09-september/L_2.java	Arrays	Number of pairs
+2025/09-september/L_20.java	Design and simulation	Packet router
+2025/09-september/L_21.java	Design and simulation	Movie rental system
+2025/09-september/L_24.java	Math and counting	Fraction to decimal
+2025/09-september/L_27.java	Math and counting	Largest triangle area
+2025/09-september/L_28.java	Arrays	Largest triangle perimeter
+2025/09-september/L_29.java	Dynamic programming	Minimum triangulation score
+2025/09-september/L_3.java	Arrays	Number of pairs
+2025/09-september/L_30.java	Math and counting	Triangular sum
+2025/09-september/L_5.java	Bit manipulation	Make integer zero
+2025/09-september/L_6.java	Math and counting	Minimum operations on ranges
+2025/09-september/L_7.java	Arrays	Sum to zero
+2025/09-september/L_8.java	Math and counting	No-zero integers
+2025/09-september/L_9.java	Dynamic programming	People aware of a secret
+2025/09-september/Priorityueue.java	Heaps and intervals	Priority queue practice
+2025/09-september/routing.java	Graphs	Distance vector routing
+2025/09-september/temp.java	Graphs	Shortest path practice
+2025/10-october/Geeks_For_Geeks/GFG_11.java	Trees	Maximum tree path sum
+2025/10-october/Geeks_For_Geeks/GFG_13.java	Trees	Maximum non-adjacent tree sum
+2025/10-october/Geeks_For_Geeks/GFG_14.java	Trees	Tree range sum
+2025/10-october/Geeks_For_Geeks/GFG_2.java	Backtracking	Combination sum
+2025/10-october/Geeks_For_Geeks/GFG_23.java	Heaps and intervals	K closest points
+2025/10-october/Geeks_For_Geeks/GFG_28.java	Graphs	Nearest cell
+2025/10-october/Geeks_For_Geeks/GFG_29.java	Trees	Tree diameter
+2025/10-october/Geeks_For_Geeks/GFG_3.java	Backtracking	Phone keypad words
+2025/10-october/Geeks_For_Geeks/GFG_30.java	Graphs	Fill a grid
+2025/10-october/Geeks_For_Geeks/GFG_31.java	Graphs	Shortest cycle
+2025/10-october/Geeks_For_Geeks/GFG_31_optimized.java	Graphs	Shortest cycle
+2025/10-october/Geeks_For_Geeks/GFG_4.java	Backtracking	Generate expressions
+2025/10-october/Geeks_For_Geeks/GFG_6.java	Backtracking	Knight's tour
+2025/10-october/Geeks_For_Geeks/GFG_8.java	Trees	Construct tree
+2025/10-october/LeetCode/L_10.java	Dynamic programming	Maximum energy
+2025/10-october/LeetCode/L_11.java	Dynamic programming	Maximum total damage
+2025/10-october/LeetCode/L_13.java	Strings	Remove anagrams
+2025/10-october/LeetCode/L_14.java	Arrays	Adjacent increasing subarrays
+2025/10-october/LeetCode/L_16.java	Arrays	Smallest missing integer
+2025/10-october/LeetCode/L_19.java	Strings	Lexicographically smallest string
+2025/10-october/LeetCode/L_2.java	Math and counting	Water bottles
+2025/10-october/LeetCode/L_20.java	Strings	Final value after operations
+2025/10-october/LeetCode/L_21.java	Arrays	Maximum frequency
+2025/10-october/LeetCode/L_23.java	Strings	Equal digits
+2025/10-october/LeetCode/L_24.java	Math and counting	Next beautiful number
+2025/10-october/LeetCode/L_4.java	Arrays	Container with most water
+2025/10-october/LeetCode/L_6.java	Graphs	Swim in rising water
+2025/10-october/LeetCode/L_8.java	Binary search	Successful pairs
+2025/11-november/GFG/GFG_1.java	Graphs	Find order
+2025/11-november/GFG/GFG_10.java	Dynamic programming	Maximum profit
+2025/11-november/GFG/GFG_19.java	Graphs	Minimum cost path
+2025/11-november/GFG/GFG_20.java	Graphs	Minimum cost
+2025/11-november/GFG/GFG_21.java	Graphs	Shortest path
+2025/11-november/GFG/GFG_22.java	Graphs	Minimum connections
+2025/11-november/GFG/GFG_23.java	Graphs	Maximum stone removal
+2025/11-november/GFG/GFG_8.java	Dynamic programming	Paths with a target sum
+2025/11-november/GFG/GFG_9.java	Dynamic programming	Chocolate pickup
+2025/11-november/GFG/alien_dictionary.java	Graphs	Alien dictionary
+2025/11-november/GFG/and_in_range.java	Bit manipulation	And in range
+2025/11-november/GFG/count_unique_substring.java	Strings	Count unique substring
+2025/11-november/GFG/floyd_warshall.java	Graphs	Floyd warshall
+2025/11-november/GFG/second_best_mst.java	Graphs	Second best mst
+2025/11-november/GFG/shortest_path_dag.java	Graphs	Shortest path dag
+2025/11-november/GFG/spanning_tree.java	Graphs	Spanning tree
+2025/11-november/GFG/subset_xor.java	Bit manipulation	Subset xor
+2025/11-november/LeetCode/L_10.java	Stacks and queues	Minimum array operations
+2025/11-november/LeetCode/L_21.java	Strings	Palindromic subsequences
+2025/11-november/LeetCode/L_23.java	Dynamic programming	Maximum sum divisible by three
+2025/11-november/LeetCode/max_number_of_k_divisible_components.java	Trees	Max number of k divisible components
+2025/11-november/LeetCode/remove_min_subarray_to_make_divisible_by_k.java	Arrays	Remove min subarray to make divisible by k
+2025/12-december/GFG/add_two_linked_lists.java	Linked lists	Add two linked lists
+2025/12-december/GFG/best_time_to_buy_stock_using_strategy.java	Arrays	Best time to buy stock using strategy
+2025/12-december/GFG/count_index_removed_having_equal_odd_even_sum.java	Arrays	Count index removed having equal odd even sum
+2025/12-december/GFG/count_magic_matrix.java	Matrices and grids	Count magic matrix
+2025/12-december/GFG/first_positive_missing_number.java	Arrays	First positive missing number
+2025/12-december/GFG/kth_element_two_sorted_array.java	Binary search	Kth element two sorted array
+2025/12-december/GFG/magic_num.java	Math and counting	Magic num
+2025/12-december/GFG/max_score_from_jump.java	Dynamic programming	Max score from jump
+2025/12-december/GFG/optimal_strategy_for_game.java	Dynamic programming	Optimal strategy for game
+2025/12-december/GFG/pyramid_transition_matrix.java	Backtracking	Pyramid transition matrix
+2025/12-december/GFG/sort_in_specific_order.java	Arrays	Sort in specific order
+2025/12-december/GFG/travelling_salesman_problem.java	Graphs	Travelling salesman problem
+2025/12-december/LeetCode/count_square_sum_triplets.java	Math and counting	Count square sum triplets
+2025/12-december/LeetCode/count_subsequence.java	Dynamic programming	Count subsequence
+2025/12-december/LeetCode/count_unique_trapezoids.java	Math and counting	Count unique trapezoids
+2025/12-december/LeetCode/count_unique_trapezoids2.java	Math and counting	Count unique trapezoids2
+2025/12-december/LeetCode/find_all_people_with_secret.java	Graphs	Find all people with secret
+2025/12-december/LeetCode/find_mentioned_users.java	Design and simulation	Find mentioned users
+2025/12-december/LeetCode/k_smallest_in_sorted_matrix.java	Binary search	K smallest in sorted matrix
+2025/12-december/LeetCode/max_value_non_overlapping_events.java	Dynamic programming	Max value non overlapping events
+2025/12-december/LeetCode/meeting_room_three.java	Heaps and intervals	Meeting room three
+2025/12-december/LeetCode/peak_element_in_2d_matrix.java	Binary search	Peak element in 2d matrix
+2025/12-december/LeetCode/regular_expression_matching.java	Dynamic programming	Regular expression matching
+2026/01-january/TreeNode.java	Trees	Tree node
+2026/01-january/bus_ticket_change.java	Arrays	Bus ticket change
+2026/01-january/construct_minimum_bitwise_array_one.java	Bit manipulation	Construct minimum bitwise array one
+2026/01-january/count_distinct_elements.java	Arrays	Count distinct elements
+2026/01-january/count_subarray_k_odd.java	Arrays	Count subarray k odd
+2026/01-january/count_subarrays_with_k_distinct_integers.java	Arrays	Count subarrays with k distinct integers
+2026/01-january/expression_contains_redundant_bracket_or_not.java	Stacks and queues	Expression contains redundant bracket or not
+2026/01-january/factor_sum_of_exactly_four_factor_numbers.java	Math and counting	Factor sum of exactly four factor numbers
+2026/01-january/find_max_product_after_dividing_binary_tree_into_two.java	Trees	Find max product after dividing binary tree into two
+2026/01-january/find_next_permutations.java	Arrays	Find next permutations
+2026/01-january/flatten_linked_list.java	Linked lists	Flatten linked list
+2026/01-january/implement_undo_and_redo.java	Stacks and queues	Implement undo and redo
+2026/01-january/intersection_of_Y_shaped_linked_list.java	Linked lists	Intersection of y shaped linked list
+2026/01-january/josephus_problem.java	Math and counting	Josephus problem
+2026/01-january/largest_magic_square.java	Matrices and grids	Largest magic square
+2026/01-january/level_with_maximum_sum.java	Trees	Level with maximum sum
+2026/01-january/max_dot_product_of_two_subsequences.java	Dynamic programming	Max dot product of two subsequences
+2026/01-january/max_integer_in_k_length_subarray.java	Arrays	Max integer in k length subarray
+2026/01-january/max_rectangle.java	Stacks and queues	Max rectangle
+2026/01-january/max_square_area_in_intersecting_rectangles.java	Math and counting	Max square area in intersecting rectangles
+2026/01-january/max_square_side_length_with_sum_less_than_or_equal_threshold.java	Binary search	Max square side length with sum less than or equal threshold
+2026/01-january/max_xor_in_subarray_of_size_k.java	Bit manipulation	Max xor in subarray of size k
+2026/01-january/maximize_area_of_square_hole_in_grid.java	Arrays	Maximize area of square hole in grid
+2026/01-january/maximum_total_matrix_sum_after_multiplying_adjacent_cell_by_negative_one.java	Matrices and grids	Maximum total matrix sum after multiplying adjacent cell by negative one
+2026/01-january/min_candy.java	Arrays	Min candy
+2026/01-january/minimize_maximum_pair_sum_array_one.java	Arrays	Minimize maximum pair sum array one
+2026/01-january/minimum_array_removal_to_sort_array_one.java	Arrays	Minimum array removal to sort array one
+2026/01-january/minimum_ascii_delete_sum_for_two_strings.java	Dynamic programming	Minimum ascii delete sum for two strings
+2026/01-january/minimum_cost_path_reversal.java	Graphs	Minimum cost path reversal
+2026/01-january/minimum_cost_to_change_string.java	Graphs	Minimum cost to change string
+2026/01-january/minimum_time_visiting_all_points.java	Math and counting	Minimum time visiting all points
+2026/01-january/minimum_window_subsequence.java	Strings	Minimum window subsequence
+2026/01-january/next_element_with_greater_frequency.java	Stacks and queues	Next element with greater frequency
+2026/01-january/remove_k_digits.java	Stacks and queues	Remove k digits
+2026/01-january/separate_square_1.java	Math and counting	Separate square 1
+2026/01-january/separate_square_2.java	Math and counting	Separate square 2
+2026/01-january/smallest_subtree_with_all_deepest_nodes.java	Trees	Smallest subtree with all deepest nodes
+2026/01-january/sort_zero_one_twos.java	Arrays	Sort zero one twos
+2026/01-january/stock_span_problem.java	Stacks and queues	Stock span problem
+2026/01-january/stream_first_non_repeating.java	Stacks and queues	Stream first non repeating
+2026/01-january/substrings_with_k_distinct.java	Strings	Substrings with k distinct
+2026/01-january/sum_of_subarray_ranges.java	Stacks and queues	Sum of subarray ranges
+2026/01-january/word_search.java	Backtracking	Word search
+2026/02-february/TreeNode.java	Trees	Tree node
+2026/02-february/all_numbers_with_specific_difference.java	Math and counting	All numbers with specific difference
+2026/02-february/balance_bst.java	Trees	Balance bst
+2026/02-february/balanced_binary_tree.java	Trees	Balanced binary tree
+2026/02-february/binary_gap.java	Bit manipulation	Binary gap
+2026/02-february/binary_watch.java	Backtracking	Binary watch
+2026/02-february/champagne_tower.java	Dynamic programming	Champagne tower
+2026/02-february/chocolate_distribution_problem.java	Arrays	Chocolate distribution problem
+2026/02-february/concatenation_of_consecutive_binary_numbers.java	Math and counting	Concatenation of consecutive binary numbers
+2026/02-february/count_binary_substrings.java	Strings	Count binary substrings
+2026/02-february/count_inversions.java	Arrays	Count inversions
+2026/02-february/count_subarrays_with_given_xor.java	Arrays	Count subarrays with given xor
+2026/02-february/divide_subarray_with_min_cost_two.java	Binary search	Divide subarray with min cost two
+2026/02-february/find_closest_pair_in_two_arrays.java	Arrays	Find closest pair in two arrays
+2026/02-february/find_h_index.java	Binary search	Find h index
+2026/02-february/find_kth_rotation.java	Binary search	Find kth rotation
+2026/02-february/form_the_largest_number.java	Arrays	Form the largest number
+2026/02-february/happiest_triplet.java	Arrays	Happiest triplet
+2026/02-february/isomorphic_strings.java	Strings	Isomorphic strings
+2026/02-february/koko_eating_bananas.java	Binary search	Koko eating bananas
+2026/02-february/last_moment_before_all_ants_fall_out.java	Arrays	Last moment before all ants fall out
+2026/02-february/longest_balanced_subarray_one.java	Arrays	Longest balanced subarray one
+2026/02-february/longest_balanced_substring_one.java	Strings	Longest balanced substring one
+2026/02-february/longest_balanced_substring_two.java	Strings	Longest balanced substring two
+2026/02-february/longest_span_in_two_binary_arrays.java	Arrays	Longest span in two binary arrays
+2026/02-february/longest_subarray_with_majority_greater_than_k.java	Arrays	Longest subarray with majority greater than k
+2026/02-february/max_min_height.java	Binary search	Max min height
+2026/02-february/max_sum_in_configuration.java	Arrays	Max sum in configuration
+2026/02-february/maximize_number_of_one.java	Arrays	Maximize number of one
+2026/02-february/maximum_circular_subarray_sum.java	Arrays	Maximum circular subarray sum
+2026/02-february/maximum_number_of_overlapping_intervals.java	Heaps and intervals	Maximum number of overlapping intervals
+2026/02-february/maximum_product_subarray.java	Arrays	Maximum product subarray
+2026/02-february/meeting_rooms.java	Heaps and intervals	Meeting rooms
+2026/02-february/minimum_deletion_to_make_string_balanced.java	Dynamic programming	Minimum deletion to make string balanced
+2026/02-february/minimum_operations_to_equalize_string.java	Strings	Minimum operations to equalize string
+2026/02-february/minimum_removal_to_balance_array.java	Arrays	Minimum removal to balance array
+2026/02-february/missing_element_in_range.java	Arrays	Missing element in range
+2026/02-february/number_of_steps_to_reduce_binary_string_to_one.java	Math and counting	Number of steps to reduce binary string to one
+2026/02-february/number_of_submatrices_that_sum_to_target.java	Matrices and grids	Number of submatrices that sum to target
+2026/02-february/number_with_alternating_bits.java	Bit manipulation	Number with alternating bits
+2026/02-february/painter_partition_problem_two.java	Binary search	Painter partition problem two
+2026/02-february/prime_number_of_set_bits_in_binary_representation.java	Bit manipulation	Prime number of set bits in binary representation
+2026/02-february/reverse_bits.java	Bit manipulation	Reverse bits
+2026/02-february/ruby/add_binary.rb	Bit manipulation	Add binary
+2026/02-february/ruby/balance_bst.rb	Trees	Balance bst
+2026/02-february/ruby/minimum_deletion_to_make_string_balanced.rb	Dynamic programming	Minimum deletion to make string balanced
+2026/02-february/ruby/sum_of_root_to_leaf_binary_numbers.rb	Trees	Sum of root to leaf binary numbers
+2026/02-february/ruby/trionic_array_two.rb	Arrays	Trionic array two
+2026/02-february/sort_integers_by_number_of_one_bits.java	Bit manipulation	Sort integers by number of one bits
+2026/02-february/special_binary_string.java	Strings	Special binary string
+2026/02-february/stock_buy_sell_one_transaction_allowed.java	Arrays	Stock buy sell one transaction allowed
+2026/02-february/sum_of_root_to_leaf_binary_numbers.java	Trees	Sum of root to leaf binary numbers
+2026/02-february/transformed_array.java	Arrays	Transformed array
+2026/02-february/trionic_array_one.java	Arrays	Trionic array one
+2026/02-february/trionic_array_two.java	Arrays	Trionic array two
+2026/02-february/typescript/number_of_steps_to_reduce_binary_string_to_one.ts	Math and counting	Number of steps to reduce binary string to one
+2026/02-february/typescript/sort_integers_by_the_number_of_one_bits.ts	Bit manipulation	Sort integers by the number of one bits
+2026/02-february/union_of_arrays_with_duplicates.java	Arrays	Union of arrays with duplicates
+2026/03-march/articulation_point_2.java	Graphs	Articulation point 2
+2026/03-march/at_most_one_segment_of_ones.java	Strings	At most one segment of ones
+2026/03-march/check_if_strings_can_be_made_equal.java	Strings	Check if strings can be made equal
+2026/03-march/chocolates_pickup.java	Dynamic programming	Chocolates pickup
+2026/03-march/complement_of_10_base_integer.java	Math and counting	Complement of 10 base integer
+2026/03-march/construct_product_matrix.java	Matrices and grids	Construct product matrix
+2026/03-march/course_schedule_1.java	Graphs	Course schedule 1
+2026/03-march/dice_throw.java	Dynamic programming	Dice throw
+2026/03-march/equal_sum_grid_partition_1.java	Matrices and grids	Equal sum grid partition 1
+2026/03-march/equal_sum_grid_partition_2.java	Matrices and grids	Equal sum grid partition 2
+2026/03-march/find_string_with_lcp.java	Strings	Find string with lcp
+2026/03-march/find_unique_binary_string.java	Strings	Find unique binary string
+2026/03-march/kth_bit_in_binary_string.ts	Bit manipulation	Kth bit in binary string
+2026/03-march/largest_number_in_one_swap.java	Math and counting	Largest number in one swap
+2026/03-march/longest_cycle_in_directed.java	Graphs	Longest cycle in directed
+2026/03-march/longest_subarray_with_atmost_two_distinct_integers.java	Arrays	Longest subarray with atmost two distinct integers
+2026/03-march/longest_substring_with_k_uniques.java	Strings	Longest substring with k uniques
+2026/03-march/matrix_similarity_after_cyclic_shifts.java	Matrices and grids	Matrix similarity after cyclic shifts
+2026/03-march/max_positive_product_path_in_matrix.java	Dynamic programming	Max positive product path in matrix
+2026/03-march/max_xor_subarray_of_size_k.java	Bit manipulation	Max xor subarray of size k
+2026/03-march/maximize_spanning_tree_with_updates.java	Graphs	Maximize spanning tree with updates
+2026/03-march/minimum_changes_to_make_alternating_string.java	Strings	Minimum changes to make alternating string
+2026/03-march/minimum_height_roots.java	Trees	Minimum height roots
+2026/03-march/minimum_swaps_to_arrange_binary_grid.java	Matrices and grids	Minimum swaps to arrange binary grid
+2026/03-march/move_all_zeroes_to_end.java	Arrays	Move all zeroes to end
+2026/03-march/number_of_ways_to_arrive_at_destination.java	Graphs	Number of ways to arrive at destination
+2026/03-march/partitioning_into_minimum_numbers_of_deci_binary_numbers.rb	Math and counting	Partitioning into minimum numbers of deci binary numbers
+2026/03-march/partitions_with_diff.java	Dynamic programming	Partitions with diff
+2026/03-march/possible_stable_binary_array_1.java	Dynamic programming	Possible stable binary array 1
+2026/03-march/pythagorean_triplet.java	Math and counting	Pythagorean triplet
+2026/03-march/smallest_window_containing_all_characters.java	Strings	Smallest window containing all characters
+2026/03-march/special_positions_in_binary_matrix.java	Matrices and grids	Special positions in binary matrix
+2026/03-march/sum_of_subarray_minimums.java	Stacks and queues	Sum of subarray minimums
+2026/03-march/trapping_rain_water.java	Arrays	Trapping rain water
+2026/04-april/consecutive_one_not_allowed.java	Dynamic programming	Consecutive one not allowed
+2026/04-april/count_increasing_subarray.java	Arrays	Count increasing subarray
+2026/04-april/decode_slanted_cipherText.java	Strings	Decode slanted cipher text
+2026/04-april/diagonal_elements.java	Matrices and grids	Diagonal elements
+2026/04-april/flip_array.java	Dynamic programming	Flip array
+2026/04-april/gray_code.java	Bit manipulation	Gray code
+2026/04-april/huffman_encoding.java	Heaps and intervals	Huffman encoding
+2026/04-april/maximum_amount_of_money_robot_can_earn.java	Dynamic programming	Maximum amount of money robot can earn
+2026/04-april/maximum_walls_destroyed_by_robots.java	Dynamic programming	Maximum walls destroyed by robots
+2026/04-april/min_distance_between_equal_elements.java	Arrays	Min distance between equal elements
+2026/04-april/minimum_distance_between_three_equal_elements.java	Arrays	Minimum distance between three equal elements
+2026/04-april/painting_the_fence.java	Dynamic programming	Painting the fence
+2026/04-april/robot_collisions.java	Stacks and queues	Robot collisions
+2026/04-april/robot_return_to_origin.java	Math and counting	Robot return to origin
+2026/04-april/segregate_zero_and_one.java	Arrays	Segregate zero and one
+2026/04-april/sorted_subsequence_of_size_3.java	Arrays	Sorted subsequence of size 3
+2026/04-april/stable_marriage_problem.java	Graphs	Stable marriage problem
+2026/04-april/target_sum.java	Dynamic programming	Target sum
+2026/04-april/walking_robot_simulation.java	Design and simulation	Walking robot simulation
+2026/04-april/walking_robot_simulation_2.java	Design and simulation	Walking robot simulation 2
+2026/04-april/xor_after_range_multiplication_queries_1.java	Bit manipulation	Xor after range multiplication queries 1
