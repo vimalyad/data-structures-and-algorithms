@@ -15,6 +15,10 @@ Explore Java implementations by topic or follow the practice archive from March 
 | How do we process ranges? | [Arrays](data-structures/arrays/) · [Segment trees](data-structures/segment-trees/) |
 | How do we reason about numbers? | [Number theory](algorithms/number-theory/) · [Bit manipulation](algorithms/bit-manipulation/) |
 
+## From a trie to autocomplete
+
+Start with the [trie examples](data-structures/tries/). A prefix lookup finds a subtree, but a search box also needs an ordered list of suggestions. Compare traversing that subtree on every keystroke with the precomputed top ten results in [Typeahead](https://github.com/vimalyad/typeahead). What changes when the ranking depends on recent searches?
+
 ## Collection statistics
 
 <!-- stats -->
